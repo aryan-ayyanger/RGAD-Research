@@ -53,8 +53,4 @@ Superseded diagnostic tests were excluded.
 
 ## AI assistance
 
-Generative AI assisted with mathematical framework
-development, implementation, debugging, analysis and
-manuscript drafting. The author is responsible for
-reviewing and verifying the research.
-
+Generative AI was used to assist with methodological development, computational analysis, code debugging, and manuscript drafting. The author takes responsibility for the final research.
