@@ -1,0 +1,7 @@
+rgad_benchmarks.csv: PASS; 60 rows; max numeric absolute difference 5.3646e-12
+rgad_design_grid.csv: PASS; 40 rows; max numeric absolute difference 5.3646e-12
+rgad_extended_mc.csv: PASS; 36 rows; max numeric absolute difference 0
+rgad_monte_carlo.csv: PASS; 12 rows; max numeric absolute difference 1.54887e-09
+rgad_quadrature.csv: PASS; 8 rows; max numeric absolute difference 0
+rgad_robust_grid.csv: PASS; 360 rows; max numeric absolute difference 0
+Tolerance: rtol=1e-7, atol=1e-10. Both scripts exited 0.
